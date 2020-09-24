@@ -27,3 +27,4 @@ You should use $ tag with related @ tag. Table shows that where to use these rel
 | Then  | @TEXT_VIEW | $SHOWN |
 
 ## Scenario Outline Schema
+![Scenario Outline schema](https://github.com/esg4aspl/SPL-AT-Gherkin-Extension/blob/master/SPL-AT-Gherkin-VSCode/media/scenario_outline_schema.png)

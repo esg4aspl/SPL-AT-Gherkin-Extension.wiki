@@ -32,7 +32,7 @@ You should use $ tag with related @ tag. Table shows that where to use these rel
 **Given** @PAGE this_is_identifier is $OPENED <br>
 **When** <parameter_for_edit_text> is $ENTERED on @EDIT_TEXT <br>
 **And** @BUTTON this_is_identifier_of_button is $CLICKED <br>
-**Then** @PAGE <parameter_for_page> is $OPENED <br>
+**Then** @PAGE <parameter_for_page> is $OPENED <br> <br>
 **Examples:** <br>
 | parameter_for_edit_text | parameter_for_page | <br>
 | this_is_value_1_for_edit_Text | "this_is_value_1_for_page" | <br>

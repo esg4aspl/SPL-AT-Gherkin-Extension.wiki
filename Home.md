@@ -38,3 +38,10 @@ You should use $ tag with related @ tag. Table shows that where to use these rel
 | this_is_value_1_for_edit_Text | "this_is_value_1_for_page" | <br>
 | this_is_value_2_for_edit_Text | "this_is_value_2_for_page" | <br>
 
+```diff
+- text in red
++ text in green
+! text in orange
+# text in gray
+@@ text in purple (and bold)@@
+```

@@ -17,13 +17,13 @@ You should use $ tag with related @ tag. Table shows that where to use these rel
 
 | Where to use  | @ Tags | $ Tags |
 | ------------- | ------------- | ------------- |
-| Given, When  | Content Cell  | Content Cell  |
-| Given, When  | Content Cell  | Content Cell  |
-| Given, When  | Content Cell  | Content Cell  |
-| Given, When  | Content Cell  | Content Cell  |
-| Then  | Content Cell  | Content Cell  |
-| Then  | Content Cell  | Content Cell  |
-| Then  | Content Cell  | Content Cell  |
-| Then  | Content Cell  | Content Cell  |
+| Given, When  | @PAGE  | $OPENED  |
+| Given, When  | @BUTTON  | $CLICKED  |
+| Given, When  | @EDIT_TEXT | $ENTERED  |
+| Given, When  | @TEXT_VIEW  | $SHOWN  |
+| Then  | @PAGE | $OPENED |
+| Then  | @BUTTON  | $ENABLED OR $DISABLED  |
+| Then  | @EDIT_TEXT  | $ENABLED OR $DISABLED  |
+| Then  | @TEXT_VIEW | $SHOWN |
 
 

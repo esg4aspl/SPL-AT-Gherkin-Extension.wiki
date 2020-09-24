@@ -27,7 +27,7 @@ You should use $ tag with related @ tag. Table shows that where to use these rel
 | Then  | @TEXT_VIEW | $SHOWN |
 
 ### Scenario Outline Schema
-**Feature:** This is the title of feature
+**Feature:** This is the title of feature <br>
 **Scenario Outline:** This is the title of scenario outline
 **Given** @PAGE this_is_identifier is $OPENED
 **When** <parameter_for_edit_text> is $ENTERED on @EDIT_TEXT 

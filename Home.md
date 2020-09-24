@@ -29,7 +29,7 @@ You should use $ tag with related @ tag. Table shows that where to use these rel
 ### Scenario Outline Schema
 **Feature:** This is the title of feature <br>
 **Scenario Outline:** This is the title of scenario outline <br>
-**Given** <div class="text-purple"> @PAGE </div> this_is_identifier is $OPENED <br>
+**Given** @PAGE this_is_identifier is $OPENED <br>
 **When** <parameter_for_edit_text> is $ENTERED on @EDIT_TEXT <br>
 **And** @BUTTON this_is_identifier_of_button is $CLICKED <br>
 **Then** @PAGE <parameter_for_page> is $OPENED <br> <br>
@@ -37,3 +37,5 @@ You should use $ tag with related @ tag. Table shows that where to use these rel
 | parameter_for_edit_text | parameter_for_page | <br>
 | this_is_value_1_for_edit_Text | "this_is_value_1_for_page" | <br>
 | this_is_value_2_for_edit_Text | "this_is_value_2_for_page" | <br>
+
+<span style="color:orange;">Word up</span>

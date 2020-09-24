@@ -1,4 +1,4 @@
-Welcome to the cherry wiki!
+Welcome to the cherry wiki! 
 
 This library and extension was inspired by [Cucumber](https://cucumber.io/) and [Gherkin](https://cucumber.io/docs/gherkin/). 
 To understand motivation of this language and extension, you can also check [paper](https://ieeexplore.ieee.org/document/8754465 "SPL-AT Gherkin: A Gherkin Extension for Feature Oriented Testing of Software Product Lines") which is published on 09 July 2019 to 2019 IEEE 43rd Annual Computer Software and Applications Conference (COMPSAC) with Tuğkan Tuğlular.
@@ -26,4 +26,15 @@ You should use $ tag with related @ tag. Table shows that where to use these rel
 | Then  | @EDIT_TEXT  | $ENABLED OR $DISABLED  |
 | Then  | @TEXT_VIEW | $SHOWN |
 
+### Scenario Outline Schema
+**Feature:** This is the title of feature
+**Scenario Outline:** This is the title of scenario outline
+**Given** @PAGE this_is_identifier is $OPENED
+**When** <parameter_for_edit_text> is $ENTERED on @EDIT_TEXT 
+**And** @BUTTON this_is_identifier_of_button is $CLICKED
+**Then** @PAGE <parameter_for_page> is $OPENED
+Examples:
+| parameter_for_edit_text | parameter_for_page |
+| this_is_value_1_for_edit_Text | "this_is_value_1_for_page" |
+| this_is_value_2_for_edit_Text | "this_is_value_2_for_page" |
 

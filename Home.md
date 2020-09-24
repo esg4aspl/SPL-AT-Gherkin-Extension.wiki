@@ -12,5 +12,18 @@ Tag structure is prepared to make transaction from cherry language to auto gener
 ### dollar sign ($)
 $ tag is used to define UI components behavior. OPENED, ENTERED, CLICKED, ENABLED, DISABLED, and SHOWN adjective keywords are selected to represent events.
 
+### @-$ pairs
+You should use $ tag with related @ tag. Table shows that where to use these related pairs.
+
+| Where to use  | @ Tags | $ Tags |
+| ------------- | ------------- | ------------- |
+| Given, When  | Content Cell  | Content Cell  |
+| Given, When  | Content Cell  | Content Cell  |
+| Given, When  | Content Cell  | Content Cell  |
+| Given, When  | Content Cell  | Content Cell  |
+| Then  | Content Cell  | Content Cell  |
+| Then  | Content Cell  | Content Cell  |
+| Then  | Content Cell  | Content Cell  |
+| Then  | Content Cell  | Content Cell  |
 
 

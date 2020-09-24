@@ -28,13 +28,13 @@ You should use $ tag with related @ tag. Table shows that where to use these rel
 
 ### Scenario Outline Schema
 **Feature:** This is the title of feature <br>
-**Scenario Outline:** This is the title of scenario outline
-**Given** @PAGE this_is_identifier is $OPENED
-**When** <parameter_for_edit_text> is $ENTERED on @EDIT_TEXT 
-**And** @BUTTON this_is_identifier_of_button is $CLICKED
-**Then** @PAGE <parameter_for_page> is $OPENED
-Examples:
-| parameter_for_edit_text | parameter_for_page |
-| this_is_value_1_for_edit_Text | "this_is_value_1_for_page" |
-| this_is_value_2_for_edit_Text | "this_is_value_2_for_page" |
+**Scenario Outline:** This is the title of scenario outline <br>
+**Given** @PAGE this_is_identifier is $OPENED <br>
+**When** <parameter_for_edit_text> is $ENTERED on @EDIT_TEXT <br>
+**And** @BUTTON this_is_identifier_of_button is $CLICKED <br>
+**Then** @PAGE <parameter_for_page> is $OPENED <br>
+**Examples:** <br>
+| parameter_for_edit_text | parameter_for_page | <br>
+| this_is_value_1_for_edit_Text | "this_is_value_1_for_page" | <br>
+| this_is_value_2_for_edit_Text | "this_is_value_2_for_page" | <br>
 

@@ -27,3 +27,11 @@ When scenarios are written in cherry language,
 3. Refresh Code side.
 ![](https://github.com/esg4aspl/SPL-AT-Gherkin-Extension/blob/master/SPL-AT-Gherkin-VSCode/resources/gif/how_to_generate_code.gif)
 
+## How to configure test environment to the project?
+After code generation operation, BaseTestNG class is created under Test folder. And, you can edit/add your test environment variables driver and wait in **setup()** method.
+
+ `@BeforeClass` <br />
+ `public void setup() throws InterruptedException` <br />
+ `{` <br />
+   `//Appium driver configurations here.` <br />
+ `}` <br />
